@@ -1,0 +1,53 @@
+/* =============================================================================
+ * dark-theme.css: DARK MODE COLORS & VARIABLES
+ * Redefines all custom variables for the dark theme.
+ * ============================================================================= */
+
+ .root {
+    /* --- THEME COLORS --- */
+    -fx-base-background: #2B2B2B; 
+    -card-background: #3C3C3C;
+    -header-background: linear-gradient(135deg, #1f2536 0%, #0d121c 100%); /* Darker gradient */
+    
+    /* Primary Action Colors (lightened for contrast) */
+    -primary-color: #7AA2F7; 
+    -primary-hover: #5A7BB9;
+    -secondary-color: #A9A9A9;
+    -secondary-hover: #888888;
+    -success-color: #5CB85C;
+    -success-hover: #4CAE4C;
+    -danger-color: #F78080;
+    -danger-hover: #E85E64;
+    -warning-color: #FFD700;
+    -warning-hover: #E0C000;
+    -info-color: #7ED4E9;
+    -info-hover: #6BC0D0;
+    -light-color: #444444; /* Darker 'light' for dark mode status bar */
+    
+    /* Text and Border Colors */
+    -dark-text-color: #EAEAEA; /* Light text on dark background */
+    -border-color: #555555;
+    
+    /* Ensure the table view base is dark */
+    -fx-base: #3C3C3C; 
+    
+    /* Apply base background color */
+    -fx-background-color: -fx-base-background;
+}
+
+/* Ensure controls have the right text colors */
+.label, .text-field, .combo-box, .table-cell {
+    -fx-text-fill: -dark-text-color; 
+}
+
+/* Override the table header background for a cleaner look */
+.student-table .column-header-background {
+    -fx-background-color: linear-gradient(to bottom, #444444, #3a3a3a);
+    -fx-border-color: -border-color;
+    -fx-border-width: 0 0 2px 0;
+}
+
+/* Adjust selected text color for dark mode */
+.student-table .table-row-cell:selected {
+    -fx-text-fill: -dark-text-color; 
+}

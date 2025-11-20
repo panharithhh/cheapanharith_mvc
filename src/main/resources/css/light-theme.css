@@ -1,0 +1,48 @@
+/* =============================================================================
+ * light-theme.css: LIGHT MODE COLORS & VARIABLES
+ * Defines all custom variables for the light theme.
+ * ============================================================================= */
+
+ .root {
+    /* --- THEME COLORS --- */
+    -fx-base-background: #f8f9fa; /* Base application background */
+    -card-background: #ffffff; /* Card/Container background */
+    -header-background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    
+    /* Primary Action Colors */
+    -primary-color: #007bff;
+    -primary-hover: #0056b3;
+    -secondary-color: #6c757d;
+    -secondary-hover: #545b62;
+    -success-color: #28a745;
+    -success-hover: #1e7e34;
+    -danger-color: #dc3545;
+    -danger-hover: #c82333;
+    -warning-color: #ffc107;
+    -warning-hover: #e0a800;
+    -info-color: #17a2b8;
+    -info-hover: #138496;
+    -light-color: #f8f9fa;
+    
+    /* Text and Border Colors */
+    -dark-text-color: #343a40; /* General text color (dark in light theme) */
+    -border-color: #dee2e6;
+    
+    /* Ensure the table view base is light */
+    -fx-base: #FFFFFF; 
+
+    /* Apply base background color */
+    -fx-background-color: -fx-base-background;
+}
+
+/* Ensure controls have the right text colors */
+.label, .text-field, .combo-box, .table-cell {
+    -fx-text-fill: -dark-text-color; 
+}
+
+/* Override the table header background for a cleaner look */
+.student-table .column-header-background {
+    -fx-background-color: linear-gradient(to bottom, #f7f7f7, #e8e8e8);
+    -fx-border-color: -border-color;
+    -fx-border-width: 0 0 2px 0;
+}
